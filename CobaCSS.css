@@ -1,0 +1,15 @@
+ #pertama{
+            color:red;
+            text-align: center;
+        }
+        .kedua {
+            color:green;
+        }
+        .content{
+       
+            border: 1px solid black;
+            border-radius: 13px;
+            background-image: url(312629.jpg);
+            background-size: cover;
+            height: 500p
+        }
